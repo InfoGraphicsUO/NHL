@@ -43,11 +43,11 @@
         <link rel="stylesheet" href="css/recording-controls.css?v=20261110-year-label">
     </head>
     <body>
-        <main data-active-view="learn">
+        <main data-active-view="explore">
             <header id="view-switcher" aria-label="Map view">
                 <div class="view-tabs" role="tablist" aria-label="Choose a map view">
-                    <button id="learn-tab" class="view-tab" type="button" role="tab" data-view-tab="learn" aria-selected="true" aria-controls="learn-view">Learn</button>
-                    <button id="explore-tab" class="view-tab" type="button" role="tab" data-view-tab="explore" aria-selected="false" aria-controls="explore-view" tabindex="-1">Explore</button>
+                    <button id="learn-tab" class="view-tab" type="button" role="tab" data-view-tab="learn" aria-selected="false" aria-controls="learn-view" tabindex="-1">Learn</button>
+                    <button id="explore-tab" class="view-tab" type="button" role="tab" data-view-tab="explore" aria-selected="true" aria-controls="explore-view">Explore</button>
                 </div>
                 <div class="view-switcher-fill">
                     <label class="recording-toggle-row" for="recording-toggle">
@@ -85,7 +85,7 @@
                 </div>
             </header>
 
-            <section id="learn-view" role="tabpanel" aria-labelledby="learn-tab">
+            <section id="learn-view" role="tabpanel" aria-labelledby="learn-tab" hidden>
                 <aside id="finder-panel" class="learn-view-panel" data-view-panel="learn" aria-labelledby="finder-panel-title">
                     <header class="finder-panel-header">
                         <h1 id="finder-panel-title">Spotlight Landmarks</h1>
@@ -129,7 +129,7 @@
                 </aside>
             </section>
 
-            <section id="explore-view" role="tabpanel" aria-labelledby="explore-tab" hidden>
+            <section id="explore-view" role="tabpanel" aria-labelledby="explore-tab">
                 <aside id="filter-panel" data-view-panel="explore" aria-labelledby="filter-panel-title">
                 <header class="filter-panel-header">
                     <span id="filter-panel-title" class="active-filter-label">Filters <span id="active-filter-count" class="count-badge count-badge--zero" aria-live="polite">0</span></span>
